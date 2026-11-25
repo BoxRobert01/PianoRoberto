@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piano Virtual</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</head>
+<body class="bg-dark text-white min-vh-100" data-bs-theme="dark">
+
+    <h1 class="text-center fw-bold my-4">Piano Proyecto</h1>
+
+
+<section class="piano-lesson">
+
+    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+
+        <select id="songSelect" class="form-select bg-primary text-white w-auto border-0">
+            <option value="twinkle">Twinkle, Twinkle, Little Star</option>
+            <option value="ode-to-joy">Ode to Joy</option>
+            <option value="fur-elise">Für Elise</option>
+        </select>
+
+        <button id="startBtn" class="btn btn-primary" type="button">
+            Iniciar canción
+        </button>
+
+        <button id="stopBtn" class="btn btn-danger" type="button">
+            Detener
+        </button>
+
+    </div>
+
+    <!-- Zona de animación -->
+    <div id="pianoLane" class="piano-lane bg-dark-subtle rounded-3 border border-secondary">
+        <div class="hit-line"></div>
+    </div>
+
+    <!-- Mensaje de instrucciones -->
+    <p id="pianoStatus" class="piano-status text-light">
+        Selecciona una canción y pulsa Iniciar canción.
+        También puedes tocar libremente.
+    </p>
+
+</section>
+
+
+    <div class="piano">
+        <div class="tecla blanca" data-pitch="C4">A</div>
+        <div class="tecla negra" data-pitch="C#4">W</div>
+        <div class="tecla blanca" data-pitch="D4">S</div>
+        <div class="tecla negra" data-pitch="D#4">E</div>
+        <div class="tecla blanca" data-pitch="E4">D</div>
+        <div class="tecla blanca" data-pitch="F4">F</div>
+        <div class="tecla negra" data-pitch="F#4">T</div>
+        <div class="tecla blanca" data-pitch="G4">G</div>
+        <div class="tecla negra" data-pitch="G#4">Y</div>
+        <div class="tecla blanca" data-pitch="A4">H</div>
+        <div class="tecla negra" data-pitch="A#4">U</div>
+        <div class="tecla blanca" data-pitch="B4">J</div>
+        <div class="tecla blanca" data-pitch="C5">K</div>
+        <div class="tecla negra" data-pitch="C#5">O</div>
+        <div class="tecla blanca" data-pitch="D5">L</div>
+        <div class="tecla negra" data-pitch="D#5">P</div>
+        <div class="tecla blanca" data-pitch="E5">;</div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
